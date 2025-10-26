@@ -1,0 +1,48 @@
+.wrapper {
+  border: 1px solid #e5e7eb;
+  background: #ffffffaa;
+  backdrop-filter: blur(4px);
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.08);
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: auto;
+}
+
+.stage {
+  background: white;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* Tablet and below */
+@media (max-width: 1024px) {
+  .wrapper {
+    padding: 8px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .wrapper {
+    padding: 6px;
+    min-height: 400px;
+  }
+  
+  .stage {
+    transform-origin: top left;
+  }
+}
+
+@media (max-width: 480px) {
+  .wrapper {
+    min-height: 300px;
+  }
+}
+
+
